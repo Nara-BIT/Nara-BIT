@@ -1,5 +1,7 @@
 # 💫 About Me:
-*Intern @ Tattvira*
+*Upcoming Intern @ Zebra Technologies*
+
+*Ex-Intern @ Tattvira*
 
 **Versatile Developer & Data Enthusiast** A highly motivated **Full Stack Developer** skilled in modern programming languages including C, C++, Java, and Python.
 
